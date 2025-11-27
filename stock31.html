@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda de Gorras</title>
+    <style>
+        body {
+            background-color: #1c1c1c;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .top-btn {
+            background-color: #b1b1b1;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+        }
+
+        .card {
+            background-color: #2b2b2b;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .price {
+            margin-top: 10px;
+            font-size: 20px;
+            color: white;
+        }
+
+        .btn-add {
+            margin-top: 10px;
+            background-color: #b1b1b1;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <button class="top-btn" onclick="location.href='index.html'">INICIO</button>
+        <button class="top-btn" onclick="location.href='carrito.html'">CARRITO</button>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="stock31/31LACHROMEBLA.webp">
+            <div class="price">$1,700</div>
+            <button class="btn-add"
+                data-nombre="Gorra Chrome Black"
+                data-precio="1700"
+                data-img="stock31/31LACHROMEBLA.webp">
+                AÑADIR AL CARRITO
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="stock31/CRYYSTALS.webp">
+            <div class="price">$1,900</div>
+            <button class="btn-add"
+                data-nombre="Gorra Crystals"
+                data-precio="1900"
+                data-img="stock31/CRYYSTALS.webp">
+                AÑADIR AL CARRITO
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="stock31/aniv.webp">
+            <div class="price">$1,800</div>
+            <button class="btn-add"
+                data-nombre="Gorra Aniv"
+                data-precio="1800"
+                data-img="stock31/aniv.webp">
+                AÑADIR AL CARRITO
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="stock31/LAELECTRIC.webp">
+            <div class="price">$1,800</div>
+            <button class="btn-add"
+                data-nombre="Gorra LA Electric"
+                data-precio="1800"
+                data-img="stock31/LAELECTRIC.webp">
+                AÑADIR AL CARRITO
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="stock31/lacloud.webp">
+            <div class="price">$1,900</div>
+            <button class="btn-add"
+                data-nombre="Gorra LA Cloud"
+                data-precio="1900"
+                data-img="stock31/lacloud.webp">
+                AÑADIR AL CARRITO
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="stock31/MURAKAMI.webp">
+            <div class="price">$1,900</div>
+            <button class="btn-add"
+                data-nombre="Gorra Murakami"
+                data-precio="1900"
+                data-img="stock31/MURAKAMI.webp">
+                AÑADIR AL CARRITO
+            </button>
+        </div>
+
+    </div>
+
+    <!-- IMPORTANTE -->
+    <script src="java.js"></script>
+
+</body>
+</html>

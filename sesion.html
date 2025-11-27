@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #3f3f3f; /* Gris oscuro (igual al fondo del otro) */
+            color: #e6e6e6; /* Gris claro */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .login-container {
+            background-color: #121212; /* Igual que el fondo del formulario anterior */
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0px 5px 25px rgba(0,0,0,0.7);
+            width: 350px;
+            min-height: 380px;
+        }
+        h2 {
+            text-align: center;
+            color: white;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            border: 1px solid #555; /* Gris medio (igual al anterior) */
+            border-radius: 4px;
+            background-color: #2b2b2b; /* Mismo gris del input del otro formulario */
+            color: #e6e6e6;
+            font-size: 16px;
+        }
+        input:focus {
+            border-color: #888; 
+            background-color: #4a4a4a; /* Gris más claro */
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #4a4a4a; /* Igual al botón del otro formulario */
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 0;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #606060; /* Hover igual que el otro */
+        }
+        .error {
+            color: #f44336;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .back-button {
+            background-color: #2b2b2b; /* Gris oscuro */
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 4px;
+            display: inline-block;
+            width: 100%;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        .back-button:hover {
+            background-color: #4a4a4a; /* Gris medio claro */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-container">
+        <h2>Iniciar Sesión</h2>
+        <form id="loginForm">
+            <input type="email" id="email" placeholder="Correo electrónico" required>
+            <input type="password" id="password" placeholder="Contraseña" required>
+            <button type="submit">Entrar</button>
+        </form>
+        <a href="javascript:history.back()" class="back-button">Regresar</a>
+        <div id="errorMessage" class="error"></div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            var email = document.getElementById('email').value;
+            var password = document.getElementById('password').value;
+            var errorMessage = document.getElementById('errorMessage');
+
+            if (email === '' || password === '') {
+                errorMessage.textContent = 'Por favor, ingresa tanto el correo como la contraseña.';
+            } else {
+                alert('Bienvenido de nuevo!');
+                errorMessage.textContent = '';
+            }
+        });
+    </script>
+
+</body>
+</html>

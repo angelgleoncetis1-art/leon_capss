@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Gorras</title>
+  <link rel="stylesheet" href="estilo.carrito.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <img src="IMAGENES/logo_leon.jpg" alt="logo">
+    </div>
+
+    <div class="btn-header">
+        <button>MI CARRITO</button>
+        <button><a href="index.html">CERRAR</button> </a>
+    </div>
+</header>
+<div class="container">
+
+    <!-- IZQUIERDA -->
+    <section class="sugerencias">
+        <h2 class="titulo">Sugerencias de Gorras</h2>
+
+        <div class="grid">
+            <div class="item">
+                <img src="IMAGENES/cafe DH.webp" alt="">
+                <p class="price">$2,900</p>
+                <button class="btn-add" 
+                    data-nombre="Gorra Champion"
+                    data-precio="2900"
+                    data-img="IMAGENES/cafe DH.webp">
+                    AÑADIR AL CARRITO
+                </button>
+            </div>
+
+            <div class="item">
+                <img src="coo.jpg" alt="">
+                <p class="price">$4,500</p>
+                <button class="btn-add" 
+                    data-nombre="Gorra Negra Pro"
+                    data-precio="4500"
+                    data-img="coo.jpg">
+                    AÑADIR AL CARRITO
+                </button>
+            </div>
+
+            <div class="item">
+                <img src="chi.jpg">$1,950</p>
+                <button class="btn-add" 
+                    data-nombre="Gorra Roja Street"
+                    data-precio="1950"
+                    data-img="chi.jpg">
+                    AÑADIR AL CARRITO
+                </button>
+            </div>
+
+            <div class="item">
+                <img src="dan.jpg" alt="">
+                <p class="price">$1,800</p>
+                <button class="btn-add" 
+                    data-nombre="Gorra Firmada"
+                    data-precio="1800"
+                    data-img="dan.jpg">
+                    AÑADIR AL CARRITO
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DERECHA -->
+    <section class="carrito">
+        <h2 class="titulo">Carrito</h2>
+        <p class="contador">Productos: <span id="contador-carrito">0</span></p>
+
+        <div id="carrito-contenido"></div>
+
+        <div class="total-box">
+            <p><strong>Total:</strong></p>
+            <p id="total-precio">$0</p>
+        </div>
+    </section>
+
+</div>
+
+<script src="java.js"></script>
+</body>
+</html>

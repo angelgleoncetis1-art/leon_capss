@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #1d1d1d;
+    color: #fff;
+}
+
+/* ENCABEZADO */
+.header {
+    width: 100%;
+    padding: 15px;
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* BOTONES DE STOCK CENTRADOS Y SEPARADOS */
+.menu-stock {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+/* BOTONES DERECHA */
+.menu-right {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: #333;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+}
+
+/* TÍTULO */
+.titulo {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+/* SLIDER */
+.slider-box {
+    width: 100%;
+    overflow: hidden;
+}
+
+.slider-box ul {
+    display: flex;
+    padding: 0;
+    width: 400%;
+    animation: slide 16s infinite;
+}
+
+.slider-box li {
+    width: 100%;
+    list-style: none;
+}
+
+.slider-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ANIMACIÓN */
+@keyframes slide {
+    0% { margin-left: 0%; }
+    20% { margin-left: 0%; }
+    25% { margin-left: -100%; }
+    45% { margin-left: -100%; }
+    50% { margin-left: -200%; }
+    70% { margin-left: -200%; }
+    75% { margin-left: -300%; }
+    100% { margin-left: -300%; }
+}
+
+/* REDES SOCIALES */
+.social-buttons {
+    margin-top: 25px;
+    padding-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+    .header img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+}

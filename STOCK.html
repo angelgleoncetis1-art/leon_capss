@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda de Gorras</title>
+
+    <style>
+        body {
+            background-color: #1c1c1c;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .top-btn {
+            background-color: #b1b1b1;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .top-btn:hover {
+            background-color: #d2d2d2;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+        }
+
+        .card {
+            background-color: #2b2b2b;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .price {
+            margin-top: 10px;
+            font-size: 20px;
+            color: white;
+        }
+
+        .btn-add {
+            margin-top: 10px;
+            background-color: #b1b1b1;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn-add:hover {
+            background-color: #d2d2d2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <button class="top-btn" onclick="location.href='index.html'">INICIO</button>
+        <button class="top-btn" onclick="location.href='carrito.html'">CARRITO</button>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="stockDH/FRM.webp">
+            <div class="price">$2,800</div>
+            <button class="btn-add"
+                data-nombre="Gorra FRM"
+                data-precio="2800"
+                data-img="stockDH/FRM.webp">
+                AÑADIR AL CARRITO
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="stockDH/WBC.webp">
+            <div class="price">$2,950</div>
+            <button class="btn-add"
+                data-nombre="Gorra WBC"
+                data-precio="2950"
+                data-img="stockDH/WBC.webp">
+                AÑADIR AL CARRITO
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="stockDH/CLAVE.webp">
+            <div class="price">$3,500</div>
+            <button class="btn-add"
+                data-nombre="Gorra Clave"
+                data-precio="3500"
+                data-img="stockDH/CLAVE.webp">
+                AÑADIR AL CARRITO
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="stockDH/NIGGA.webp">
+            <div class="price">$3,800</div>
+            <button class="btn-add"
+                data-nombre="Gorra Nigga"
+                data-precio="3800"
+                data-img="stockDH/NIGGA.webp">
+                AÑADIR AL CARRITO
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="stockDH/THECLUB.webp">
+            <div class="price">$4,000</div>
+            <button class="btn-add"
+                data-nombre="Gorra The Club"
+                data-precio="4000"
+                data-img="stockDH/THECLUB.webp">
+                AÑADIR AL CARRITO
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="stockDH/TOMBO.webp">
+            <div class="price">$3,900</div>
+            <button class="btn-add"
+                data-nombre="Gorra Tombo"
+                data-precio="3900"
+                data-img="stockDH/TOMBO.webp">
+                AÑADIR AL CARRITO
+            </button>
+        </div>
+
+    </div>
+
+    <!-- NECESARIO PARA QUE FUNCIONE EL CARRITO -->
+    <script src="java.js"></script>
+
+</body>
+</html>
